@@ -8,11 +8,10 @@
 
 ### windows WSLでの環境構築
 
-NGS解析入門で使用する各ソフトウェアを、Windows10 で使用するための設定方法です。<br>
-なお、事前に Windows Subsystem for Linux （WSL）がインストールされていることが前提です。<br>
-WSL/WSL2 のいずれでも構いません。
+NGS解析入門で使用する各ソフトウェアを、Windows10,11 で使用するための設定方法です。<br>
+なお、事前に Windows Subsystem for Linux （WSL）がインストールされていることが前提です。
 
-参考） https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
+参考） https://learn.microsoft.com/ja-jp/windows/wsl/install
 
 以下、使用したディストリビューションは Ubuntu 18.04 LTS です。
 
