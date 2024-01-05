@@ -73,7 +73,7 @@ cd ~/Desktop
 続き：
 ```
 mkdir ~/bin
-cp sratoolkit.3.0.7-mac64/bin/* ~/bin/
+cp sratoolkit.3.0.10-mac64/bin/* ~/bin/
 ```
 
 新しいOSではこのままでは実行できません。システム設定の変更が必要です。
