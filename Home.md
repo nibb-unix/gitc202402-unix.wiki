@@ -40,7 +40,6 @@
 
 #### 講義資料補足
 * [[macOSにおけるhomebrewの使い方|]]
-* [[qsub 実行例|qsub]]
 * [[基礎生物学研究所が管理している計算機(BIAS)について|https://biaswiki.nibb.ac.jp/menu/index.php/%E7%94%9F%E7%89%A9%E6%83%85%E5%A0%B1%E8%A7%A3%E6%9E%90%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0]]
 <br>(BIASは申請していただければ所外の方でも利用が可能です。)
 
