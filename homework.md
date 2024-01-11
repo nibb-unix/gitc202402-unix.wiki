@@ -16,7 +16,7 @@
 * UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p8-9 を参照）
   * Macをお使いの場合は「ターミナル」(アプリケーション -> ユーティリティ)を起動して使うこと
 
-  * Windowsをお使いの場合は [Windows10 UNIX環境構築ガイド]() または [Windows11 UNIX環境構築ガイド]() を参考のこと
+  * Windowsをお使いの場合は [Windows10 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202402-unix/blob/main/documents/WSL_win10.pdf) または [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202402-unix/blob/main/documents/WSL_win11.pdf) を参考のこと
 
     * $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します 
     * 返ってくる結果から、それぞれ何か行われているか考えてみてください
