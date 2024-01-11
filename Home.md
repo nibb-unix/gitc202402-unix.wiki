@@ -39,7 +39,7 @@
 * [[おわりに|]]
 
 #### 講義資料補足
-* [[macOSにおけるhomebrewの使い方|]]
+* [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202402-unix/blob/main/documents/brew.pdf]]
 
 #### 講義資料、サンプルデータおよびZoomでの講義動画についての注意事項
 * 使用する講義資料、サンプルデータおよび講義動画の著作権は基礎生物学研究所に帰属します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
