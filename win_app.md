@@ -33,6 +33,7 @@ Windowsのデスクトップに置いたファイルをWSLで扱いたい場合�
 
 WSL上で以下のコマンドを実行します。
 ```
+cd
 sudo apt update
 sudo apt dist-upgrade
 ```
@@ -51,12 +52,25 @@ sudo apt install bowtie2
 sudo apt install samtools
 sudo apt install cutadapt
 sudo apt install fastqc
+sudo apt install wget
 ```
 
-3. パスを通す
+3. sratoolkit のダウンロード
+```
+wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz
+tar zxvf sratoolkit.current-ubuntu64.tar.gz
+```
 
-DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
-パスの詳細についてはUNIX基本コマンドで触れていきます。<br>
+4. seqkit のダウンロード
+```
+wget https://github.com/shenwei356/seqkit/releases/download/v2.6.1/seqkit_linux_386.tar.gz
+tar zxvf seqkit_linux_386.tar.gz
+```
+
+
+5. sratoolkit と seqkit をインストールする （≒パスを通す）
+
+ダウンロードしたソフトウェアを使うためにパスを通します。（パスの詳細についてはUNIX基本コマンドで触れます）<br>
 ~/.bash_profile を作成・編集し、以下を記載して保存します。
 
 メモ帳で "bash_profile.txt"というファイルを作成します。ここではデスクトップに保存してください。
