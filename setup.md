@@ -16,12 +16,16 @@
     * https://www.r-project.org/
   * FastQC　
     * https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
-    * M1チップのMacをお使いの場合は以下の手順に従って動かしてください。
+    * M1/M2チップのMacをお使いの場合は以下の手順に従って動かしてください。
       1. FASTQCをダウンロード後、Control+ダブルクリックで開く。場合によっては[Rosetta](https://support.apple.com/ja-jp/HT211861)を導入する。
       2. [oracle.com/java/technologies/downloads/#java17](http://oracle.com/java/technologies/downloads/#java17) から、macOS　ARM64 DMG Installer をダウンロードしてインストール
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
     * Excel, Numbers, LibreOffice, OpenOffice Calc など何を使用しても構いません。
+
+  * 残りのソフトウェアを下記の記事に従ってインストールしてください
+    * Mac
+    * Windows
 
 ## デュアルディスプレイの推奨
 * 本講習は一般的なノートPCでも受講いただけますが、下記の環境であるとより一層受講しやすくなります。
