@@ -95,4 +95,10 @@ mkdir ~/bin
 mv seqkit ~/bin/
 cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
 ```
-```seqkit``` コマンドを実行し、使い方がずらずら出れば成功<br>GoodLuck
+```seqkit``` コマンドを実行し、使い方がずらずら出れば成功<br>
+
+6. 最後に
+* **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
+
+
+GoodLuck
