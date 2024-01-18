@@ -36,6 +36,11 @@ WSL上で以下のコマンドを実行します。
 sudo apt update
 sudo apt dist-upgrade
 ```
+
+err
+https://qiita.com/ryosukeYamazaki/items/c04ec3ff78aac6eb8d26
+
+
 sudo apt dist-upgrade は更新されたファイルをDLしてアップデートします。時間がかかる場合があります
 
 2. 続けて各種ソフトウェアのインストール
