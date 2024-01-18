@@ -24,8 +24,8 @@
     * Excel, Numbers, LibreOffice, OpenOffice Calc など何を使用しても構いません。
 
   * 残りのソフトウェアを下記の記事に従ってインストールしてください
-    * Mac
-    * Windows
+    * [Mac](https://github.com/nibb-unix/gitc202402-unix/wiki/Mac_app)
+    * [Windows](https://github.com/nibb-unix/gitc202402-unix/wiki/Win_app)
 
 ## デュアルディスプレイの推奨
 * 本講習は一般的なノートPCでも受講いただけますが、下記の環境であるとより一層受講しやすくなります。
