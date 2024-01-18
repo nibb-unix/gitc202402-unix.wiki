@@ -24,7 +24,7 @@ brew tap brewsci/bio
 
 ```
 brew install bowtie2
-brew install fastqc (未インストールの場合）
+brew install fastqc
 brew install seqkit
 brew install cutadapt
 brew install sratoolkit
@@ -59,13 +59,20 @@ pip3 -V
 pip3 install numpy
 ```
 
-8. pip3 でHTSeqをインストール
+9. pip3 でHTSeqをインストール
 ```
 pip3 install HTSeq
 ```
 
+10. FastQC 用のJavaをインストール
+  * [Intel Mac](https://www.java.com/ja/download/) の緑のボタン（Download Java for macOS Intel） からダウンロードしてインストール
+  * [M1/M2 Mac](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=249543_4d245f941845490c91360409ecffb3b4) からダウンロードしてインストール
+
+Java をインストールし終わったら、ターミナルに戻って```fastqc```と実行してみてください、FastQCの画面が起動すればOKです。<br>
+**講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルからfastqcコマンドで起動してください。**
 
 
+11. 最後に
 比較的新しいOSではインストールしたソフトがそのまま実行できず、システム設定の変更が必要です。
 
 ***
