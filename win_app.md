@@ -70,62 +70,29 @@ tar zxvf seqkit_linux_386.tar.gz
 
 5. sratoolkit と seqkit をインストールする （≒パスを通す）
 
-ダウンロードしたソフトウェアを使うためにパスを通します。（パスの詳細についてはUNIX基本コマンドで触れます）<br>
-~/.bash_profile を作成・編集し、以下を記載して保存します。
-
-メモ帳で "bash_profile.txt"というファイルを作成します。ここではデスクトップに保存してください。
+* ダウンロードしたソフトウェアを使うために、ホームディレクトリの下に「bin」というディレクトリを作成し、そのディレクトリにパスを通す （パスの詳細についてはUNIX基本コマンドで履修予定）<br>
+* WSL2から抜けて、「メモ帳」を起動する
+* ファイル名は、bash_profile.txt　　とし、中に以下の内容を書いてデスクトップに保存する
 ```
 PATH=$PATH:~/bin
 PATH=$PATH:~/.local/bin
 export PATH
 ```
-その後WSL2を起動し、cd コマンドでデスクトップに移動し、mvコマンドでホームディレクトリ(~)に"bash_profile.txt"を移動させます。
-さらに"bash_profile.txt"という名前を".bash_profile"に変更します。
+* WSL2を再起動し、以下のコマンドを実行する。これは、先のファイルを".bash_profile" と改名して、WSL2のホームディレクトリに保存している
+* WSL2を起動してすぐの状態では、「Windowsの」ホームディレクトリにいることに注意
+
 ```
 cd Desktop
-mv bash_profile.txt ~/
-cd ~/
+cp bash_profile.txt ~/
+cd
 mv bash_profile.txt .bash_profile
-```
-
-その後、.bash_profile の内容を反映させます。
-```
 source ~/.bash_profile
 ```
-また、ホームディレクトリに bin ディレクトリを作成しておきましょう。
+* ソフトウェアを、パスを通したディレクトリ（~/bin）に置く
+
 ```
 mkdir ~/bin
-```
-
-4. そのまま実行できるソフトウェア(seqkit, sratoolkit)の準備
-
-以下のソフトウェアをダウンロードします。
-
-seqkit	https://bioinf.shenwei.me/seqkit/download/<br>
-sratoolkit https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
-
-OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
-DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
-
-```
-cd Downloads/
-cp seqkit ~/bin
+mv seqkit ~/bin
 cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
 ```
-
-5. pipでインストールできるファイルの準備
-
-Pythonで動かすソフトウェアを準備します。まずはpip3をインストールします。（実行に長い時間がかかることがあります）
-```
-sudo apt install python3-pip
-```
-（注：Ubuntu 18.04 はPython2とPython3環境が混在しています。pipコマンドはPython2を、pip3コマンドはPython3をデフォルトで呼び出します。<br>
-Python2は事実上使用しないので、Python3で以下説明を行います）
-
-次に、以下のソフトウェアをpip3でインストールします。
-
-cutadapt #version 3.4
-```
-　python3 -m pip install --user --upgrade cutadapt
-```
-（この方法でインストールされたファイルは  ~/.local/bin に置かれます。）
+```seqkit``` コマンドを実行し、使い方がずらずら出れば成功<br>GoodLuck
