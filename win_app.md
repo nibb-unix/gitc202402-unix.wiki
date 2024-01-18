@@ -50,6 +50,7 @@ sudo apt install emacs
 sudo apt install bowtie2
 sudo apt install samtools
 sudo apt install cutadapt
+sudo apt install fastqc
 ```
 
 3. パスを通す
