@@ -55,26 +55,7 @@ pip3 install numpy
 pip3 install HTSeq
 ```
 
-9. SRAtoolkitをインストール
-以下のソフトウェアをダウンロードします。<br>
-https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
-* Intel Mac -> [MacOS x86-64 bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.0.10/sratoolkit.3.0.10-mac-x86_64.tar.gz)
-* M1/2 Mac -> [MacOS Arm64 bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.0.10/sratoolkit.3.0.10-mac-arm64.tar.gz)
 
-ダウンロードしたファイルを解凍すると、sratoolkit.3.0.10-mac-(x86_64 または arm64) というディレクトリができます。<br>
-その中の「bin」ディレクトリの中に、アプリケーションが入っています。<br>
-これらを全てホームディレクトリの下の「bin」ディレクトリにコピーします。
-
-「ダウンロード」フォルダにダウンロードして解凍した場合
-```
-cd ~/Downloads
-```
-
-続き：
-```
-mkdir ~/bin
-cp sratoolkit.3.0.10-mac-x86_64/bin/* ~/bin/
-```
 
 新しいOSではこのままでは実行できません。システム設定の変更が必要です。
 
@@ -86,26 +67,6 @@ cp sratoolkit.3.0.10-mac-x86_64/bin/* ~/bin/
 
 ***
 
-
- 
-SRAtoolkit の実行には、１回だけ　vdb-config の実行が必要です。
-```
-~/bin/vdb-config --interactive
-```
-画面が変わりGUIになります。各タブは単語の頭文字のキーを押すことによって切り替えることができます。
-cキーを押して、CACHEのみこのように設定します。
-
-CACHE : uを押して使用するメモリを+で足します。1Mくらいで良いです。
-
-それ以外はデフォルトのままにします。 sキーを押して設定を保存した後、xキーを押してこのモードを抜けてください。
-
-その後、 sratoolkitのソフト（例えば fastq-dump）をフルパスで実行してみてください。
-
-```
-~/bin/fastq-dump
-```
-usageが表示されればOKです。
-必要なら、 置いた場所（この例では ~/bin/） にコマンドサーチパスを通しておいてください。
 
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
