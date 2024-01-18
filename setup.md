@@ -14,8 +14,12 @@
 * コースで使う解析ソフトウェアをお手持ちの端末にインストールしてください。
   * R
     * https://www.r-project.org/
-  * FastQC　
-    * https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+  * FastQC
+    * Java が必要です。
+      * [Intel Mac](https://www.java.com/ja/download/) の緑のボタン（Download Java for macOS Intel） からダウンロードしてインストール
+      * [M1/M2 Mac](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=249543_4d245f941845490c91360409ecffb3b4) からダウンロードしてインストール
+    * FastQCのダウンロード
+https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
     * M1/M2チップのMacをお使いの場合は以下の手順に従って動かしてください。
       1. FASTQCをダウンロード後、Control+ダブルクリックで開く。場合によっては[Rosetta](https://support.apple.com/ja-jp/HT211861)を導入する。
       2. [oracle.com/java/technologies/downloads/#java17](http://oracle.com/java/technologies/downloads/#java17) から、macOS　ARM64 DMG Installer をダウンロードしてインストール
