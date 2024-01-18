@@ -39,7 +39,7 @@ python3 -V
 ```
 
 **Python 3.9.6** か、それ以上（3.10, 3.11...等）と出ればOK。　「**8**」に進む<br><br>
-もし、```python3 not found``` と出たり、低いバージョンが出た場合は「**6**」に進むこと。
+もし、```python3 not found``` と出たり、低いバージョンが出た場合は「**6**」に進むこと。<br><br>
 
 6. Homebrew を用いて python3系をインストール
 
@@ -65,8 +65,9 @@ pip3 install HTSeq
 ```
 
 10. FastQC 用のJavaをインストール
-  * [Intel Mac](https://www.java.com/ja/download/) の緑のボタン（Download Java for macOS Intel） からダウンロードしてインストール
-  * [M1/M2 Mac](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=249543_4d245f941845490c91360409ecffb3b4) からダウンロードしてインストール
+  * お使いのMacのCPUによってどちらかを選択
+    * [Intel Mac](https://www.java.com/ja/download/) の緑のボタン（Download Java for macOS Intel） からダウンロードしてインストール
+    * [M1/M2 Mac](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=249543_4d245f941845490c91360409ecffb3b4) からダウンロードしてインストール
 
 Java をインストールし終わったら、ターミナルに戻って```fastqc```と実行してみてください、FastQCの画面が起動すればOKです。<br>
 **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルからfastqcコマンドで起動してください。**
