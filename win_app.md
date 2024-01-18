@@ -43,7 +43,8 @@ https://qiita.com/ryosukeYamazaki/items/c04ec3ff78aac6eb8d26
 
 sudo apt dist-upgrade は更新されたファイルをDLしてアップデートします。時間がかかる場合があります
 
-2. 続けて各種ソフトウェアのインストール
+2. 続けて各種ソフトウェアのインストール<br>
+　```Do you want to continue? [Y/n]``` の質問が出たら「**Y**」(Yes) を入力してリターン
 ```
 sudo apt install emacs
 sudo apt install bowtie2
