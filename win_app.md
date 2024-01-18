@@ -92,7 +92,7 @@ source ~/.bash_profile
 
 ```
 mkdir ~/bin
-mv seqkit ~/bin
+mv seqkit ~/bin/
 cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
 ```
 ```seqkit``` コマンドを実行し、使い方がずらずら出れば成功<br>GoodLuck
