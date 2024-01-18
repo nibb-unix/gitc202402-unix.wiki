@@ -76,7 +76,7 @@ source ~/.bash_profile
 mkdir ~/bin
 ```
 
-4. バイナリで実行できるファイル(seqkit)の準備
+4. そのまま実行できるソフトウェア(seqkit, sratoolkit)の準備
 
 以下のソフトウェアをダウンロードします。
 
