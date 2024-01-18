@@ -32,20 +32,29 @@ brew install samtools
 brew install emacs
 ```
 
-5. Homebrew を用いて python3系をインストール
+5. python3 のバージョンを確認
+
+```
+python3 -V
+```
+
+**Python 3.9.6** か、それ以上（3.10, 3.11...等）と出ればOK。　「**8**」に進む<br><br>
+もし、```python3 not found``` と出たり、低いバージョンが出た場合は「**6**」に進むこと。
+
+6. Homebrew を用いて python3系をインストール
 
 ```
 brew install python3
 ```
 
-6. python3 と pip3 がインストールされたか確認、Python 3.9.6、pip 21.2.4... 等と出ればOK
+7. python3 と pip3 がインストールされたか確認、Python 3.9.6、pip 21.2.4... 等と出ればOK
 
 ```
 python3 -V
 pip3 -V
 ```
 
-7. pip3 で pythonの数値計算用ライブラリ numpy をインストール
+8. pip3 で pythonの数値計算用ライブラリ numpy をインストール
 ```
 pip3 install numpy
 ```
@@ -57,11 +66,11 @@ pip3 install HTSeq
 
 
 
-新しいOSではこのままでは実行できません。システム設定の変更が必要です。
+比較的新しいOSではインストールしたソフトがそのまま実行できず、システム設定の変更が必要です。
 
 ***
 
-システム環境設定 - セキュリティとプライバシー - プライバシー - デベロッパツール
+システム環境設定 - プライバシーとセキュリティ - プライバシー - デベロッパツール
 
 ターミナル.app にチェック → Macのパスワード入力が促され、ターミナルが再起動されます
 
