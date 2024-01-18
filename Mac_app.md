@@ -58,22 +58,22 @@ pip3 install HTSeq
 9. SRAtoolkitをインストール
 以下のソフトウェアをダウンロードします。<br>
 https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software<br>
-DLしたファイルは、展開したあと、実行形式のファイルを適当な場所に置きます。
-以下は ~/bin/に置いた例を示します。
+* Intel Mac -> [MacOS x86-64 bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.0.10/sratoolkit.3.0.10-mac-x86_64.tar.gz)
+* M1/2 Mac -> [MacOS Arm64 bit architecture](https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/3.0.10/sratoolkit.3.0.10-mac-arm64.tar.gz)
+
+ダウンロードしたファイルを解凍すると、sratoolkit.3.0.10-mac-(x86_64 または arm64) というディレクトリができます。<br>
+その中の「bin」ディレクトリの中に、アプリケーションが入っています。<br>
+これらを全てホームディレクトリの下の「bin」ディレクトリにコピーします。
 
 「ダウンロード」フォルダにダウンロードして解凍した場合
 ```
 cd ~/Downloads
 ```
-「デスクトップ」にダウンロードして解凍した場合
-```
-cd ~/Desktop
-```
 
 続き：
 ```
 mkdir ~/bin
-cp sratoolkit.3.0.10-mac64/bin/* ~/bin/
+cp sratoolkit.3.0.10-mac-x86_64/bin/* ~/bin/
 ```
 
 新しいOSではこのままでは実行できません。システム設定の変更が必要です。
