@@ -70,7 +70,7 @@ pip3 install HTSeq
     * [M1/M2 Mac](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=249543_4d245f941845490c91360409ecffb3b4) からダウンロードしてインストール
 
 Java をインストールし終わったら、ターミナルに戻って```fastqc```と実行してみてください、FastQCの画面が起動すればOKです。<br>
-**講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルからfastqcコマンドで起動してください。**
+**講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
 
 
 11. 最後に
