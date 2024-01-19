@@ -62,7 +62,7 @@ sudo apt install python3-pip
 pip3 install numpy
 pip3 install HTSeq
 ```
-* numpyは ```already satisfied: numpy``` と出るかもすれないがそれはそれで良い
+* numpyは ```already satisfied: numpy``` と出るかもしれないがそれはそれで良い
 
 4. sratoolkit のダウンロードと解凍
 ```
