@@ -64,17 +64,12 @@ pip3 install numpy
 pip3 install HTSeq
 ```
 
-10. FastQC 用のJavaをインストール
-  * お使いのMacのCPUによってどちらかを選択
-    * [Intel Mac](https://www.java.com/ja/download/) の緑のボタン（Download Java for macOS Intel） からダウンロードしてインストール
-    * [M1/M2 Mac](https://javadl.oracle.com/webapps/download/AutoDL?BundleId=249543_4d245f941845490c91360409ecffb3b4) からダウンロードしてインストール
-
-Java をインストールし終わったら、ターミナルで```fastqc```と実行し、FastQCの画面が起動すればOK<br>
-**講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
+10. fastqc の起動確認
+* ターミナルで```fastqc```と実行し、FastQCの画面が起動すればOK<br>
+* **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
 
 
-11. 最後に
-比較的新しいOSではインストールしたソフトがそのまま実行できず、システム設定の変更が必要です。
+11. 最後に：インストールしたソフトがそのまま実行できない場合、システム設定の変更が必要
 
 ***
 
