@@ -76,7 +76,7 @@ tar zxvf seqkit_linux_386.tar.gz
 ```
 mkdir ~/bin
 ```
-* WSL2を再起動
+* **WSL2を再起動**
 * Ubuntuのホームディレクトリに移動してから、ソフトウェアを ```~/bin``` に置く
 
 ```
@@ -84,8 +84,12 @@ cd
 mv seqkit ~/bin/
 cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
 ```
-```seqkit``` コマンドを実行し、使い方がずらずら出れば成功<br>
-  * もし
+```seqkit``` コマンドを実行し、使い方がずらっと画面に出れば成功<br>
+  * もし```seqkit: command not found``` になる場合、下記のコマンドを実行してから、WSLを再起動してみてください
+  ```
+  echo 'export PATH=$PATH:~/bin' >> .profile
+  ```
+  * これでダメならすみません
 
 6. 最後に
 * **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
