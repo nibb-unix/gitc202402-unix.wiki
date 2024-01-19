@@ -76,7 +76,7 @@ tar zxvf seqkit_linux_386.tar.gz
 ```
 mkdir ~/bin
 ```
-* **WSL2を再起動**
+* **WSLを再起動**
 * Ubuntuのホームディレクトリに移動してから、ソフトウェアを ```~/bin``` に置く
 
 ```
