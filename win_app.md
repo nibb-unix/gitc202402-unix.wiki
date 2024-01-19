@@ -60,7 +60,7 @@ sudo apt install python3-pip
 3. HTSeqのインストール
 ```
 pip3 install numpy
-pip3 install htseq
+pip3 install HTSeq
 ```
 * numpyは ```already satisfied: numpy``` と出るかもすれないがそれはそれで良い
 
