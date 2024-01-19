@@ -46,30 +46,29 @@ python3 -V
 ```
 brew install python3
 ```
-
-7. python3 と pip3 がインストールされたか確認、Python 3.9.6、pip 21.2.4... 等と出ればOK
-
+* 己のシェルを確認
 ```
-python3 -V
-pip3 -V
+echo $SHELL
 ```
+ここで、```/bin/zsh``` と出た場合は、pip3はフルパス ```/usr/local/bin/pip3``` で実行する必要がある
 
-8. pip3 で pythonの数値計算用ライブラリ numpy をインストール
+8. pip3 で pythonの数値計算用ライブラリ numpy と、HTSeq をインストール
 ```
 pip3 install numpy
-```
-
-9. pip3 でHTSeqをインストール
-```
 pip3 install HTSeq
 ```
+* brewでインストールしたpython3を使い、シェルがzshの場合：
+```
+/usr/local/bin/pip3 install numpy
+/usr/local/bin/pip3 install HTSeq
+```
 
-10. fastqc の起動確認
+9. fastqc の起動確認
 * ターミナルで```fastqc```と実行し、FastQCの画面が起動すればOK<br>
 * **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
 
 
-11. 最後に：インストールしたソフトがそのまま実行できない場合、システム設定の変更が必要
+10. 最後に：インストールしたソフトがそのまま実行できない場合、システム設定の変更が必要
 
 ***
 
