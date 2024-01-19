@@ -17,9 +17,10 @@ NGS解析入門で使用する各ソフトウェアを、Windows10,11 で使用�
 
 0. WSLとWindowsのディレクトリ位置
 
-WSLを起動するとカレントディレクトリが /mnt/c/Users/(Windowsのユーザー名） になります。<br>
-これはWindowsでいうところの 「C:\ユーザー\ユーザー名」 にあたります。<br>
-WSLでのホームフォルダは /home/ユーザー名 であり、起動時のカレントディレクトリとは異なります。
+* WSLを起動するとカレントディレクトリが /mnt/c/Users/Windowsのユーザー名 になります。<br>
+  * これはWindowsでいうところの 「C:\ユーザー\Windowsのユーザー名」 にあたります。<br>
+* WSLでのホームフォルダは /home/Ubuntuのユーザー名 であり、起動時のカレントディレクトリとは異なります。
+  * （**UNIX界のお約束**として、ホームディレクトリは「~」で表すことができます）
 
 lsコマンドで確認すると、デスクトップやダウンロードが見えます。<br>
 Windowsのデスクトップに置いたファイルをWSLで扱いたい場合、以下のディレクトリを参照します。<br>
@@ -31,18 +32,18 @@ Windowsのデスクトップに置いたファイルをWSLで扱いたい場合�
 
 1. Ubuntuの更新
 
-WSL上で以下のコマンドを実行します。
+WSL上で以下のコマンドを実行します。（全てのインストール済みapt対応ソフトウェアをアップデートします。時間がかかる場合があります）
 ```
 cd
 sudo apt update
 sudo apt dist-upgrade
 ```
+* もし下記のようなエラーが出る場合は、https://qiita.com/ryosukeYamazaki/items/c04ec3ff78aac6eb8d26 を参考に、DNSサーバを設定してやってください
 
-err
-https://qiita.com/ryosukeYamazaki/items/c04ec3ff78aac6eb8d26
-
-
-sudo apt dist-upgrade は更新されたファイルをDLしてアップデートします。時間がかかる場合があります
+```
+  Err:1 http://archive.ubuntu.com/ubuntu focal InRelease
+  Temporary failure resolving 'archive.ubuntu.com'``` 
+```
 
 2. 続けて各種ソフトウェアのインストール<br>
 　```Do you want to continue? [Y/n]``` の質問が出たら「**Y**」(Yes) を入力してリターン
@@ -55,13 +56,13 @@ sudo apt install fastqc
 sudo apt install wget
 ```
 
-3. sratoolkit のダウンロード
+3. sratoolkit のダウンロードと解凍
 ```
 wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz
 tar zxvf sratoolkit.current-ubuntu64.tar.gz
 ```
 
-4. seqkit のダウンロード
+4. seqkit のダウンロードと解凍
 ```
 wget https://github.com/shenwei356/seqkit/releases/download/v2.6.1/seqkit_linux_386.tar.gz
 tar zxvf seqkit_linux_386.tar.gz
@@ -70,32 +71,21 @@ tar zxvf seqkit_linux_386.tar.gz
 
 5. sratoolkit と seqkit をインストールする （≒パスを通す）
 
-* ダウンロードしたソフトウェアを使うために、ホームディレクトリの下に「bin」というディレクトリを作成し、そのディレクトリにパスを通す （パスの詳細についてはUNIX基本コマンドで履修予定）<br>
-* WSL2から抜けて、「メモ帳」を起動する
-* ファイル名は、bash_profile.txt　　とし、中に以下の内容を書いてデスクトップに保存する
-```
-PATH=$PATH:~/bin
-PATH=$PATH:~/.local/bin
-export PATH
-```
-* WSL2を再起動し、以下のコマンドを実行する。これは、先のファイルを".bash_profile" と改名して「WSL2の」ホームディレクトリに保存している
-* WSL2を起動してすぐの状態では、「Windowsの」ホームディレクトリにいることに注意
-
-```
-cd Desktop
-cp bash_profile.txt ~/
-cd
-mv bash_profile.txt .bash_profile
-source ~/.bash_profile
-```
-* ソフトウェアを、パスを通したディレクトリ（~/bin）に置く
+* ダウンロードしたソフトウェアを使うために、ホームディレクトリの下に「bin」というディレクトリを作成する。Ubuntuのデフォルト設定では、~/bin というディレクトリが存在すれば、そこにパスが通る （パスの詳細についてはUNIX基本コマンドで履修予定）
 
 ```
 mkdir ~/bin
+```
+* WSL2を再起動
+* Ubuntuのホームディレクトリに移動してから、ソフトウェアを ```~/bin``` に置く
+
+```
+cd
 mv seqkit ~/bin/
 cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
 ```
 ```seqkit``` コマンドを実行し、使い方がずらずら出れば成功<br>
+  * もし
 
 6. 最後に
 * **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
