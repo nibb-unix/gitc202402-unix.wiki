@@ -38,7 +38,7 @@ cd
 sudo apt update
 sudo apt dist-upgrade
 ```
-* もし下記のようなエラーが出る場合は、https://qiita.com/ryosukeYamazaki/items/c04ec3ff78aac6eb8d26 を参考に、DNSサーバを設定してやってください
+* もし下記のようなエラーが出る場合は、https://qiita.com/ryosukeYamazaki/items/c04ec3ff78aac6eb8d26 を参考に、DNSサーバを設定してやって再挑戦のこと
 
 ```
   Err:1 http://archive.ubuntu.com/ubuntu focal InRelease
