@@ -54,22 +54,30 @@ sudo apt install samtools
 sudo apt install cutadapt
 sudo apt install fastqc
 sudo apt install wget
+sudo apt install python3-pip
 ```
 
-3. sratoolkit のダウンロードと解凍
+3. HTSeqのインストール
+```
+pip3 install numpy
+pip3 install htseq
+```
+* numpyは ```already satisfied: numpy``` と出るかもすれないがそれはそれで良い
+
+4. sratoolkit のダウンロードと解凍
 ```
 wget https://ftp-trace.ncbi.nlm.nih.gov/sra/sdk/current/sratoolkit.current-ubuntu64.tar.gz
 tar zxvf sratoolkit.current-ubuntu64.tar.gz
 ```
 
-4. seqkit のダウンロードと解凍
+5. seqkit のダウンロードと解凍
 ```
 wget https://github.com/shenwei356/seqkit/releases/download/v2.6.1/seqkit_linux_386.tar.gz
 tar zxvf seqkit_linux_386.tar.gz
 ```
 
 
-5. sratoolkit と seqkit をインストールする （≒パスを通す）
+6. sratoolkit と seqkit をインストールする （≒パスを通す）
 
 * ダウンロードしたソフトウェアを使うために、ホームディレクトリの下に「bin」というディレクトリを作成する。Ubuntuのデフォルト設定では、~/bin というディレクトリが存在すれば、そこにパスが通る （パスの詳細についてはUNIX基本コマンドで履修予定）
 
@@ -82,7 +90,7 @@ mkdir ~/bin
 ```
 cd
 mv seqkit ~/bin/
-cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
+cp -r sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
 ```
 ```seqkit``` コマンドを実行し、使い方がずらっと画面に出れば成功<br>
   * もし```seqkit: command not found``` になる場合、下記のコマンドを実行してから、WSLを再起動してみてください
@@ -91,7 +99,7 @@ cp sratoolkit.3.0.10-ubuntu64/bin/* ~/bin/
   ```
   * これでダメならすみません
 
-6. 最後に
+7. 最後に
 * **講義内では、FastQCのアイコンをダブルクリックして起動していますが、聴講の皆様はターミナルから```fastqc```コマンドで起動してください。**
 
 
