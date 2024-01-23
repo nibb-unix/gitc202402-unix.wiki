@@ -10,6 +10,6 @@
 * [Windows10 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202402-unix/blob/main/documents/WSL_win10.pdf)
 * [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202402-unix/blob/main/documents/WSL_win11.pdf)
 
-## 解析用ソフトウェアを自身のPCにインストールする方法
+## 解析用ソフトウェアを自身のPCにインストールする方法（R以外）
 * [[Mac|Mac_app]]
 * [[Windows|win_app]]
