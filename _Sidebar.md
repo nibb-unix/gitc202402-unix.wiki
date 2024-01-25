@@ -12,6 +12,7 @@
 
 ## 参考
 * [[UNIXコマンド早見表|commands]]
+* [[R関数早見表|R function]]
 * [[RNA-seq入門 Wiki|https://github.com/nibb-gitc/gitc2024feb-rnaseq/wiki]](2024/2 開催)
 
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202402-unix/wiki/]]
