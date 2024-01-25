@@ -47,7 +47,7 @@
 |[]|行列・データフレームの要素参照　　例）```m1[2,4]```|
 |dim|行列・データフレームの次元(行数、列数)を表示　　例）```dim(m1)```|
 |nrow, ncol|行列・データフレームの行数、列数　　例）```nrow(m1)```|
-|%*%|行列積　　例）m1 %*% m2|
+|%*%|行列積　　例）```m1 %*% m2```|
 
 |データフレームの読み書き・操作| |
 |:----|:----|
@@ -84,24 +84,22 @@
 |list|リストの作成　　例）```l <- list(1, “a”)```|
 |class|オブジェクトのクラス名の表示　　例）```class(obj)```|
 |str|オブジェクトの内部構造を表示　　例）```str(obj)```|
+
 |総称関数| |
+|:----|:----|
 |print|オブジェクトの内容を表示　　例）```print(result)```|
 |summary|オブジェクトの内容を要約して表示　　例）```summary(result)```|
 |plot|オブジェクトの種類に応じたプロットの作成　　例）```plot(result)```|
 
 |関数・プログラムの作成| |
 |:----|:----|
-|function|関数の作成|
-| |　　例） square <- function(x) { return(x^2) }|
-|source|ファイルからプログラム（関数定義など）を読み込んで実行する|
-| |　　例） source(“program.R”)|
+|function|関数の作成　　例） ```square <- function(x) { return(x^2) }|```
+|source|ファイルからプログラム（関数定義など）を読み込んで実行する　　例） ```source(“program.R”)```|
 
 |パッケージの利用| |
 |:----|:----|
-|install.packages|パッケージのインストール 例）install.pacakges("MASS")|
-|update.packages|パッケージの更新　　　例）update.packages("MASS")|
-|library|パッケージのロード　　例）library("MASS")|
-|help(package=#)|パッケージのヘルプ　　例）help(package="MASS")|
-|biocLite|Bioconductorパッケージのインストール|
-| |　　例）source("https://bioconductor.org/biocLite.R")|
-| |    biocLite("edgeR")|
+|install.packages|パッケージのインストール 例）```install.pacakges("MASS")```|
+|update.packages|パッケージの更新　　　例）```update.packages("MASS")```|
+|library|パッケージのロード　　例）```library("MASS")```|
+|help(package=#)|パッケージのヘルプ　　例）```help(package="MASS")```|
+|biocLite|Bioconductorパッケージのインストール<br>　　例）```source("https://bioconductor.org/biocLite.R")```<br>    ```biocLite("edgeR")```|
