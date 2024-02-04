@@ -22,7 +22,7 @@ fasterq-dumpのオプションにアクセッション番号を指定するこ�
 3. RelationsのSRAのエントリー名(SRP044366)をクリックする。
 4. 12個の実験データ(SRXで始まる)がリストされている。これらに結びついていランデータ（SRRで始まる)を取得するために、Run Selectorというツールを使う。これは、 “Send results to Run selector”というリンクをクリックする（または右上のSend to: をクリックしてからRun Selectorを選択する）。
 5. Select テーブルのDownloadに中のAccession Listをクリックする。ランデータのアクセッション番号のリストがダウンロードされる(ファイル名：SRR_Acc_List.txt)
-6. Prefetch コマンドにダウンロードしたアクセッション番号のリストファイルを指定してダウンロードする。ダウンロードしたSRA形式のファイルをsraというディレクトリの下に格納する。
+6. ダウンロードしたリストファイルを用いて、Prefetch コマンドでデータを一度にダウンロードする。ダウンロードしたSRA形式のファイルをsraというディレクトリの下に格納する。
 
        $ prefetch -O sra –option-file SRR_Acc_List.txt
 
