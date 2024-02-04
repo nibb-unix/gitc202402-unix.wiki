@@ -26,6 +26,6 @@ fasterq-dumpのオプションにアクセッション番号を指定するこ�
 
        $ prefetch -O sra –option-file SRR_Acc_List.txt
 
-7. ダウンロードしたファイルを、Fasterq-dumpコマンドでFASTQフォーマットに変換する。出力結果はfastqというディレクトリに格納する。
+7. ダウンロードしたSRA形式の配列ファイルを、Fasterq-dumpコマンドでFASTQフォーマットに変換する。出力結果はfastqというディレクトリに格納する。
 
        $ fasterq-dump -O fastq sra/*/*.sra
