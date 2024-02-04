@@ -19,7 +19,7 @@ fasterq-dumpのオプションにアクセッション番号を指定するこ�
 
 1. NCBIのホームページhttps://www.ncbi.nlm.nih.gov/ にアクセスし、検索窓にアクセッション番号GSE59468を入力する。
 2. ヒットしたGEOエントリーが最初に表示されるので、タイトルをクリックしてデータにアクセスする。
-3. RelationsのSRAのエントリー名([SRP044366](https://www.ncbi.nlm.nih.gov/sra?term=SRP044366))をクリックする。
+3. RelationsのSRAのエントリー名(SRP044366)をクリックする。
 4. 12個の実験データ(SRXで始まる)がリストされている。これらに結びついている配列（ランデータ; SRRで始まる)を取得するために、Run Selectorというツールを使う。これは、 “Send results to Run selector”というリンクをクリックする（または右上のSend to: をクリックしてからRun Selectorを選択する）。
 5. Select テーブルのDownloadに中のAccession Listをクリックする。ランデータのアクセッション番号のリストがダウンロードされる(ファイル名：SRR_Acc_List.txt)。Prefetch コマンドにダウンロードしたアクセッション番号のリストファイルを指定してダウンロードする。ダウンロードしたSRA形式のファイルをsraというディレクトリの下に格納する。
 
