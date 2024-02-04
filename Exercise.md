@@ -10,6 +10,7 @@
 ## 実践演習
 * [[case1|case1]]  -- 実践演習１　RNA-Seq 解析結果の集計(1)
 * [[case2|case2]]  -- 実践演習2　RNA-Seq 解析結果の集計(2)
+* [[supplementary|suppl]] -- 補足：公的データベースからのRNA-Seqデータのダウンロード
 
 ***
 
