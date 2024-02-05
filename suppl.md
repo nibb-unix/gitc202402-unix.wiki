@@ -25,7 +25,7 @@ INSDにおいて、ゲノムやトランスクリプトームなどの大規模�
 5. Run Selectorの画面が表示される。ここで、Select と名付けられた2番目のテーブルのDownloadカラムにある"Accession List"をクリックする。ランデータのアクセッション番号のリストがダウンロードされる(ファイル名：SRR_Acc_List.txt)
 6. ダウンロードしたリストファイルを用いて、Prefetch コマンドでリスト中のランデータを一度にダウンロードする。ダウンロードしたSRA形式のファイルは、sraというディレクトリの下に格納する。
 
-       $ prefetch -O sra –option-file SRR_Acc_List.txt
+       $ prefetch -O sra --option-file SRR_Acc_List.txt
 
 7. ダウンロードしたSRA形式の配列ファイルを、Fasterq-dumpコマンドでFASTQフォーマットに変換する。出力結果はfastqというディレクトリに格納する。
 
