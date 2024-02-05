@@ -5,7 +5,7 @@ GenBankなどの国際塩基配列データベース(INSD) において、NGSの
 
     $ prefetch -O 出力ディレクトリ アクセッション番号
 
-ダウンロードされるデータはSRA形式という独自の形式であるため、FASTQファイルにするためにfasterq-dump(またはfastq-dump)コマンドでフォーマットを変換する必要がある。
+ダウンロードされるデータはSRA形式という独自の形式であるため、FASTQファイルにするためにfastq-dumpコマンド、またはその高速化版のfasterq-dumpコマンドでフォーマットを変換する必要がある。
 
     $ fasterq-dump SRAファイル
 
