@@ -9,7 +9,7 @@ GenBankなどの国際塩基配列データベース(INSD) において、NGSの
 
     $ fasterq-dump SRAファイル
 
-fasterq-dumpのオプションにアクセッション番号を指定することで、prefetchを介さずに直接ダウンロードしてfastqフォーマットに変換することもできる。
+fasterq-dumpのオプションにアクセッション番号を指定することで、prefetchを介さずに直接ダウンロードしてFASTQフォーマットに変換することもできる。
 
     $ fasterq-dump アクセッション番号
 
@@ -28,10 +28,10 @@ INSDにおいて、ゲノムやトランスクリプトームなどの大規模�
 3. GEOエントリーのページが表示される。ここではプロジェクトの情報、サンプルの情報、データ処理の方法などを確認できるほか、Supplementary fileとして処理後のカウントデータが提供されていれば、そのダウンロードもできる。
 RNA-seqの配列データのダウンロードは、SRA Run Selector というツールを通じてリストが作成できるようになっている。ページ最下部にRun Selector へのリンクがあるのでこれをクリックする。あるいは（直接リンクがない場合）、SRAへのリンク(SRP044366)をクリックし、表示されたリストの右上にある Send to: をクリックしてからRun Selectorを選択する。
 5. Run Selectorの画面が表示される。ここで、Select と名付けられた2番目のテーブルのDownloadカラムにある"Accession List"をクリックする。ランデータのアクセッション番号のリストがダウンロードされる(ファイル名：SRR_Acc_List.txt)
-6. ダウンロードしたリストファイルを用いて、Prefetch コマンドでリスト中のランデータを一度にダウンロードする（--option-fileオプション）。ダウンロードしたSRA形式のファイルは、sraというディレクトリの下に格納する。
+6. ダウンロードしたリストファイルを用いて、prefetch コマンドでリスト中のランデータを一度にダウンロードする（--option-fileオプション）。ダウンロードしたSRA形式のファイルは、sraというディレクトリの下に格納する。
 
        $ prefetch -O sra --option-file SRR_Acc_List.txt
 
-7. ダウンロードしたSRA形式の配列ファイルを、Fasterq-dumpコマンドでFASTQフォーマットに変換する。出力結果はfastqというディレクトリに格納する。
+7. ダウンロードしたSRA形式の配列ファイルを、fasterq-dumpコマンドでFASTQフォーマットに変換する。出力結果はfastqというディレクトリに格納する。
 
        $ fasterq-dump -O fastq sra/*/*.sra
