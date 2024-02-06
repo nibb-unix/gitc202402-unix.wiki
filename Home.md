@@ -29,6 +29,10 @@
 * [[UNIX基本コマンド|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/1_unix.pdf]]
 * [[R入門|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/2_R.pdf]]
 * [[統計学入門|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/3_statistics.pdf]]
+  * 講義中に理解度テストを行います。講義中の指示に従って回答してください。
+    * 1: https://forms.gle/ifzMESkNmea6i3ad8
+    * 2: https://forms.gle/aihPAb56MHRvNur79
+    * 3: https://forms.gle/bK9V2hZng9WcBxAY7
 
 #### 9/15分
 * [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/4_format.pdf]]
