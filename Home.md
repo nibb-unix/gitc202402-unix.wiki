@@ -30,6 +30,15 @@
 * [[R入門|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/2_R.pdf]]
 * [[統計学入門|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/3_statistics.pdf]]
   * 講義中に理解度テストを行います。講義中の指示に従って回答してください。
+
+  * 受講生の方向けリンク
+
+    * 1: https://forms.gle/H7PAcANheMp2Axoy7
+    * 2: https://forms.gle/PrwnS3kXRS6MYbwMA
+    * 3: https://forms.gle/k2TzHMiwU9hbB4hS8
+
+  * 聴講生の方向けリンク
+
     * 1: https://forms.gle/ifzMESkNmea6i3ad8
     * 2: https://forms.gle/aihPAb56MHRvNur79
     * 3: https://forms.gle/bK9V2hZng9WcBxAY7
