@@ -18,6 +18,5 @@
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202402-unix/wiki/]]
 
 ## アンケート
-* [UNIX mini](https://docs.google.com/forms/d/e/1FAIpQLSfeUMPTM-oAblh7Wu7V0G1cBi53j5xdDVxJAU_e2iMDxJ6YjQ/viewform)
 * [受講生の方]()
 * [聴講生の方]()
