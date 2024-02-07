@@ -7,7 +7,7 @@
 * [[日程|Program]]
 * [[講義資料|https://github.com/nibb-unix/gitc202402-unix/wiki#講義資料]]
 * [[演習問題|Exercise]]
-* [[よくある質問|FAQ]]
+* [[よくある質問|FAQ]] new!!
 * [[正誤表|Errata]]
 
 ## 参考
