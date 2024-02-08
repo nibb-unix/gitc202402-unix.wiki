@@ -78,7 +78,13 @@
 * [聴講生の方](https://forms.gle/2WqV6JXUS4QLckDs5)
 
 ## Web links
-R
+
+#### 生物情報解析システム
+
+- [BIAS wiki](https://biaswiki.nibb.ac.jp/menu/)
+    - 使い方、利用申請の方法など
+
+#### R
 - [R home](http://cran.r-project.org/)
     - R本家サイト
 - [R japanese Wiki](http://www.okadajp.org/RWiki/)
@@ -86,7 +92,7 @@ R
 - [Try R](http://tryr.codeschool.com/levels/1/challenges/3)
     - R自習サイト（予習におすすめ）
 
-次世代シーケンサー解析コマンド
+#### 次世代シーケンサー解析コマンド
 - [bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
     - ショートリードのリファレンスデータへのマッピング
 - [samtools](http://www.htslib.org)
