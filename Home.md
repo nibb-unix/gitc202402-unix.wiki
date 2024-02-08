@@ -50,7 +50,7 @@
 * ~~[[AI解析入門|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/7_AI.pdf]]~~
   * 2024/2/8 11:20追記 資料が更新されました。[[AI解析入門 ver.2|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/7_AI_ver2.pdf]]
 * [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/8_text.pdf]]
-* [[おわりに|]]
+* [[おわりに|https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/9_closing.pdf]]
 
 #### 講義資料補足
 * [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202402-unix/blob/main/documents/brew.pdf]]
